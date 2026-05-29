@@ -1,10 +1,8 @@
 # unit-converter
 
-# 🔄 Unit Converter
-
 A simple and intuitive web-based unit converter that transforms between Metric and Imperial units for **length**, **volume**, and **mass**.
 
-## 🌟 Features
+## Features
 
 - **Length Conversion**: Meters ↔ Feet
 - **Volume Conversion**: Liters ↔ Gallons
@@ -13,20 +11,20 @@ A simple and intuitive web-based unit converter that transforms between Metric a
 - **Clean UI**: Responsive design with clear result display
 - **Instant Feedback**: Results shown immediately after clicking Convert
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
 
-## 📦 How to Use
+##  How to Use
 
 1. Clone or download this repository
 2. Open `index.html` in your web browser
 3. Enter a positive number in the input box
 4. Click **Convert** to see the results
 
-## 📐 Conversion Formulas
+##  Conversion Formulas
 
 | Type | Conversion |
 |------|------------|
